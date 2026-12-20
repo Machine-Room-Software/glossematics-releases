@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Glossematics</title>
+    <link>https://glossematics.com</link>
+    <description>Most recent releases of Glossematics.</description>
+    <language>en</language>
+    <item>
+      <title>Version 1.0.0-rc.2</title>
+      <pubDate>Sun, 20 Dec 2026 22:44:27 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-rc.2</sparkle:shortVersionString>
+      <sparkle:channel>beta</sparkle:channel>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Machine-Room-Software/glossematics-releases/releases/tag/v1.0.0-rc.2</link>
+      <sparkle:fullReleaseNotesLink>https://github.com/Machine-Room-Software/glossematics-releases/releases/tag/v1.0.0-rc.2</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[### Added
+
+- Renamed the application to **Glossematics** (`com.machineroomsoftware.Glossematics`), with automatic one-time preference migration from existing Glass installs on first launch.
+- Added **Stable** and **Beta** Sparkle update channels backed by `https://updates.glossematics.com/appcast.xml`, with an **Include beta updates** toggle under **Settings › Windows & Tabs › Updates**.]]></description>
+      <enclosure url="https://github.com/Machine-Room-Software/glossematics-releases/releases/download/v1.0.0-rc.2/Glossematics-1.0.0-rc.2.zip" length="15504285" type="application/octet-stream" sparkle:edSignature="1czq4uE0WieqDwnp1YnjwsWCo96UqRDDxNbbGD76M8AB4lZE7SUpXacGxWqptz+dT29gCZOn9UalSGEMs6LPDQ==" />
+    </item>
+  </channel>
+</rss>
