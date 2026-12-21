@@ -6,6 +6,28 @@
     <description>Most recent releases of Glossematics.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0-rc.3</title>
+      <pubDate>Mon, 21 Dec 2026 05:29:44 +0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-rc.3</sparkle:shortVersionString>
+      <sparkle:channel>beta</sparkle:channel>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Machine-Room-Software/glossematics-releases/releases/tag/v1.0.0-rc.3</link>
+      <sparkle:fullReleaseNotesLink>https://github.com/Machine-Room-Software/glossematics-releases/releases/tag/v1.0.0-rc.3</sparkle:fullReleaseNotesLink>
+      <atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="alternate" type="application/x-apple-diskimage" href="https://github.com/Machine-Room-Software/glossematics-releases/releases/download/v1.0.0-rc.3/Glossematics-1.0.0-rc.3.dmg" />
+      <description sparkle:format="markdown"><![CDATA[### Added
+
+- Install Glossematics from the new **DMG** by dragging the app into Applications. In-app updates still use the ZIP.
+- The redesigned **About Glossematics** window shows a mountain landscape by day or at dusk. Hold **Option** to see it drawn in terminal characters.
+
+### Changed
+
+- The default appearance now uses a blue accent, separate glass settings for active and inactive windows, 12-point text, and a blinking underline cursor.
+- Both Option keys now default to **Meta** in the terminal.
+- To restore defaults, use **Reset…** in the lower-left corner of Settings. The app menu no longer includes Reset Settings.]]></description>
+      <enclosure url="https://github.com/Machine-Room-Software/glossematics-releases/releases/download/v1.0.0-rc.3/Glossematics-1.0.0-rc.3.zip" length="16073605" type="application/octet-stream" sparkle:edSignature="NSYjlYp3JiKbNzBxp8WStJv9dGDbZgaSE2aD7XLUWnEhlSU0G/KpqHccarmySeOYFeoTFdJXQbrcc38pnANbAQ==" />
+    </item>
+    <item>
       <title>Version 1.0.0-rc.2</title>
       <pubDate>Sun, 20 Dec 2026 22:44:27 +0000</pubDate>
       <sparkle:version>13</sparkle:version>
