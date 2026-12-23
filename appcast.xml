@@ -6,6 +6,27 @@
     <description>Most recent releases of Glossematics.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0</title>
+      <pubDate>Wed, 23 Dec 2026 16:53:49 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Machine-Room-Software/glossematics-releases/releases/tag/v1.0.0</link>
+      <sparkle:fullReleaseNotesLink>https://github.com/Machine-Room-Software/glossematics-releases/releases/tag/v1.0.0</sparkle:fullReleaseNotesLink>
+      <atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="alternate" type="application/x-apple-diskimage" href="https://github.com/Machine-Room-Software/glossematics-releases/releases/download/v1.0.0/Glossematics-1.0.0.dmg" />
+      <description sparkle:format="markdown"><![CDATA[First general release of Glossematics—a native, GPU-accelerated macOS terminal built on Soda with translucent glass materials, numbered tab Glyphs, Tab Overview, session restoration, shell integration, and built-in Help.
+
+### Added
+
+- Added a dedicated **General** pane in Settings (⌘1) bringing together **On startup, open** and **Software updates** with an inline **Check Now…** button.
+- Updated **Glossematics Help** to cover the new General pane.
+
+### Changed
+
+- Prerelease installs now enable **Include beta updates** by default, while stable releases stay on the stable update channel unless you opt in.]]></description>
+      <enclosure url="https://github.com/Machine-Room-Software/glossematics-releases/releases/download/v1.0.0/Glossematics-1.0.0.zip" length="16745592" type="application/octet-stream" sparkle:edSignature="Ps94K5v8aJNw38bRys5OhBvQJRHAi9yU5MYcr2vJh+RL6hffqnVuLYmLU/8FziR8cD1zXKfjczmd4NhA3QVNBQ==" />
+    </item>
+    <item>
       <title>Version 1.0.0-rc.4</title>
       <pubDate>Mon, 21 Dec 2026 12:04:20 +0000</pubDate>
       <sparkle:version>15</sparkle:version>
